@@ -1,0 +1,29 @@
+RajwadiGazak/
+├── app/
+│   ├── build.gradle.kts
+│   ├── proguard-rules.pro
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       ├── res/
+│       │   ├── values/strings.xml
+│       │   ├── values-hi/strings.xml
+│       │   └── xml/file_paths.xml
+│       └── java/com/rajwadigazak/app/
+│           ├── MainActivity.kt
+│           ├── di/AppContainer.kt
+│           ├── theme/Theme.kt
+│           ├── i18n/LocaleManager.kt
+│           ├── security/SecurityManager.kt
+│           ├── data/
+│           │   ├── db/GazakDatabase.kt
+│           │   ├── db/Entities.kt
+│           │   ├── db/Daos.kt
+│           │   └── repo/GazakRepository.kt
+│           ├── domain/AccountingEngine.kt
+│           ├── export/ReportExporter.kt
+│           └── ui/
+│               ├── NavGraph.kt
+│               ├── screens/DashboardScreen.kt
+│               ├── screens/SalesAndPurchaseScreens.kt
+│               └── screens/ReportsBackupScreens.kt
+└── keystore/release.jks   (generate locally; never commit)
